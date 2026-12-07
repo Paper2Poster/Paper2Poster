@@ -24,8 +24,16 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
 + [From Transient Prompts to Persistent Control: Scientific Poster Generation via Recursive Semantic-Geometric Contracts (PosterVisor)](https://arxiv.org/abs/2609.17326) (Sept., 2026)  
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.17326)
 
++ [Beyond Instruction-Driven Editing: Source-Grounded Problem Discovery with User-Governed Repair for Scientific Posters (PROS)](https://arxiv.org/abs/2609.01813) (Sept., 2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.01813)
+
++ [AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design](https://arxiv.org/abs/2608.13560) (Aug., 2026)  
+  [![Star](https://img.shields.io/github/stars/Yaxin9Luo/AutoDesign.svg?style=social&label=Star)](https://github.com/Yaxin9Luo/AutoDesign)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2608.13560)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://autodesign.designanything.ai/)
+
 + [PosterMELD: Multi-Agent Paper-to-Poster Generation for Controllable Design Diversity with Editable Print-Ready Outputs](https://arxiv.org/abs/2608.02218) (Aug., 2026)  
-  [![Star](https://img.shields.io/github/stars/imhaojie/PosterMELD.svg?style=social&label=Star)](https://github.com/imhaojie/PosterMELD)
+  [![Star](https://img.shields.io/github/stars/Shannon4Science/PosterMELD.svg?style=social&label=Star)](https://github.com/Shannon4Science/PosterMELD)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2608.02218)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://imhaojie.github.io/PosterMELD/)
 
@@ -53,11 +61,11 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
   [![Star](https://img.shields.io/github/stars/yutao1024/PaperX.svg?style=social&label=Star)](https://github.com/yutao1024/PaperX)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2602.03866)
 
-+ [APEX: Academic Poster Editing Agentic Expert](https://arxiv.org/abs/2601.04794) (Jan., 2026)  
++ [APEX: Academic Poster Editing Agentic Expert](https://arxiv.org/abs/2601.04794) (Jan., 2026 | EMNLP 2026 Findings)  
   [![Star](https://img.shields.io/github/stars/Breesiu/APEX.svg?style=social&label=Star)](https://github.com/Breesiu/APEX)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2601.04794)
 
-+ [SciPostGen: Bridging the Gap between Scientific Papers and Poster Layouts](https://arxiv.org/abs/2511.22490) (Nov., 2025 | CVPR 2026)  
++ [SciPostGen: Bridging the Gap between Scientific Papers and Poster Layouts](https://arxiv.org/abs/2511.22490) (Nov., 2025 | CVPR 2026 Findings)  
   [![Star](https://img.shields.io/github/stars/omron-sinicx/paper2layout.svg?style=social&label=Star)](https://github.com/omron-sinicx/paper2layout)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2511.22490)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://omron-sinicx.github.io/paper2layout/)
@@ -69,6 +77,7 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
 + [PosterGen: Aesthetic-Aware Paper-to-Poster Generation via Multi-Agent LLMs](https://arxiv.org/abs/2508.17188) (Aug., 2025 | CVPR 2026 Findings)  
   [![Star](https://img.shields.io/github/stars/Y-Research-SBU/PosterGen.svg?style=social&label=Star)](https://github.com/Y-Research-SBU/PosterGen)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2508.17188)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://Y-Research-SBU.github.io/PosterGen)
 
 + [Paper2Poster: Multimodal Poster Automation from Scientific Papers](https://arxiv.org/abs/2505.21497) (May., 2025 | NeurIPS 2025)  
   [![Star](https://img.shields.io/github/stars/Paper2Poster/Paper2Poster.svg?style=social&label=Star)](https://github.com/Paper2Poster/Paper2Poster)
@@ -95,6 +104,14 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.23230)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://reconstruct-a-poster.github.io/)
 
++ [Beyond Instruction-Driven Editing: Source-Grounded Problem Discovery with User-Governed Repair for Scientific Posters (PROS-Bench)](https://arxiv.org/abs/2609.01813) (Sept., 2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.01813)
+
++ [AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design (PosterBench)](https://arxiv.org/abs/2608.13560) (Aug., 2026)  
+  [![Star](https://img.shields.io/github/stars/Yaxin9Luo/AutoDesign.svg?style=social&label=Star)](https://github.com/Yaxin9Luo/AutoDesign)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2608.13560)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://autodesign.designanything.ai/)
+
 + [PosterHarness: Turning Scientific Poster Generation into an Auditable Instruction-Following Benchmark](https://arxiv.org/abs/2607.03006) (July., 2026)  
   [![Star](https://img.shields.io/github/stars/tyy99phy/paper_poster_harness.svg?style=social&label=Star)](https://github.com/tyy99phy/paper_poster_harness)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2607.03006)
@@ -107,7 +124,11 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2606.02915)
   [![Website](https://img.shields.io/badge/Dataset-9cf)](https://huggingface.co/datasets/Any2Poster/any2poster-bench)
 
-+ [SciPostGen: Bridging the Gap between Scientific Papers and Poster Layouts](https://arxiv.org/abs/2511.22490) (Nov., 2025 | CVPR 2026)  
++ [APEX: Academic Poster Editing Agentic Expert (APEX-Bench)](https://arxiv.org/abs/2601.04794) (Jan., 2026 | EMNLP 2026 Findings)  
+  [![Star](https://img.shields.io/github/stars/Breesiu/APEX.svg?style=social&label=Star)](https://github.com/Breesiu/APEX)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2601.04794)
+
++ [SciPostGen: Bridging the Gap between Scientific Papers and Poster Layouts](https://arxiv.org/abs/2511.22490) (Nov., 2025 | CVPR 2026 Findings)  
   [![Star](https://img.shields.io/github/stars/omron-sinicx/scipostgen_dataset_construction.svg?style=social&label=Star)](https://github.com/omron-sinicx/scipostgen_dataset_construction)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2511.22490)
   [![Website](https://img.shields.io/badge/Dataset-9cf)](https://huggingface.co/datasets/omron-sinicx/scipostgen)
@@ -132,7 +153,7 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2502.17540)
   [![Website](https://img.shields.io/badge/Dataset-9cf)](https://huggingface.co/datasets/rohitsaxena/PosterSum)
 
-+ [SciPostLayout: A Dataset for Layout Analysis and Layout Generation of Scientific Posters](https://arxiv.org/abs/2407.19787) (July., 2024)  
++ [SciPostLayout: A Dataset for Layout Analysis and Layout Generation of Scientific Posters](https://arxiv.org/abs/2407.19787) (July., 2024 | BMVC 2024)  
   [![Star](https://img.shields.io/github/stars/omron-sinicx/scipostlayout.svg?style=social&label=Star)](https://github.com/omron-sinicx/scipostlayout)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2407.19787)
   [![Website](https://img.shields.io/badge/Dataset-9cf)](https://huggingface.co/datasets/omron-sinicx/scipostlayout_v2)
@@ -141,8 +162,23 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
 + [Paper2Poster SKILL](https://github.com/Paper2Poster/Paper2Poster/tree/main/skills)  
   [![Star](https://img.shields.io/github/stars/Paper2Poster/Paper2Poster.svg?style=social&label=Star)](https://github.com/Paper2Poster/Paper2Poster)
 
++ [VASP skills (`vasp-semparser` & `vasp-viscomposer`)](https://github.com/WTHH031230/VASP/tree/main/skills)  
+  [![Star](https://img.shields.io/github/stars/WTHH031230/VASP.svg?style=social&label=Star)](https://github.com/WTHH031230/VASP)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://wthh031230.github.io/VASP/)
+
++ [AutoDesign Agent Skills (Poster, PPT, Webpage, Video)](https://github.com/Yaxin9Luo/AutoDesign/tree/main/agent_skills)  
+  [![Star](https://img.shields.io/github/stars/Yaxin9Luo/AutoDesign.svg?style=social&label=Star)](https://github.com/Yaxin9Luo/AutoDesign)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://autodesign.designanything.ai/)
+
 + [ResearchStudio: paper2poster skill](https://github.com/microsoft/ResearchStudio/blob/main/ResearchStudio-Reel/skills/paper2poster/README.md)  
   [![Star](https://img.shields.io/github/stars/microsoft/ResearchStudio.svg?style=social&label=Star)](https://github.com/microsoft/ResearchStudio)
+
++ [paper2anything skills (`paper2poster`, `paper2slides`, `paper2html`)](https://github.com/QuZhan51496/paper2anything)  
+  [![Star](https://img.shields.io/github/stars/QuZhan51496/paper2anything.svg?style=social&label=Star)](https://github.com/QuZhan51496/paper2anything)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://quzhan51496.github.io/paper2anything/)
+
++ [ARIS: `paper-poster-html` & `paper-slides` skills](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/paper-poster-html/SKILL.md)  
+  [![Star](https://img.shields.io/github/stars/wanshuiyin/Auto-claude-code-research-in-sleep.svg?style=social&label=Star)](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)
 
 + [ArcDeck skill](https://github.com/RehgLab/ArcDeck/tree/main/arcdeck-skill)  
   [![Star](https://img.shields.io/github/stars/RehgLab/ArcDeck.svg?style=social&label=Star)](https://github.com/RehgLab/ArcDeck)
@@ -157,11 +193,17 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
 + [Anthropic Agent Skills: pptx](https://github.com/anthropics/skills/tree/main/skills/pptx)  
   [![Star](https://img.shields.io/github/stars/anthropics/skills.svg?style=social&label=Star)](https://github.com/anthropics/skills)
 
-+ [VASP skills (`vasp-semparser` & `vasp-viscomposer`)](https://github.com/WTHH031230/VASP/tree/main/skills)  
-  [![Star](https://img.shields.io/github/stars/WTHH031230/VASP.svg?style=social&label=Star)](https://github.com/WTHH031230/VASP)
-  [![Website](https://img.shields.io/badge/Website-9cf)](https://wthh031230.github.io/VASP/)
-
 ### Paper-to-Slides
++ [GroundedPPT: From Slide Images to Editable PowerPoint via Relation-Aware Reconstruction and Render-Guided Local Refinement](https://arxiv.org/abs/2612.06764) (Dec., 2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.06764)
+
++ [KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization](https://arxiv.org/abs/2611.33715) (Nov., 2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.33715)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://keydeck-slide.github.io/)
+
++ [Building Presentation Intelligence for High-Quality Slide Generation (Logics-PPT)](https://arxiv.org/abs/2610.30888) (Oct., 2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.30888)
+
 + [SlideLab: Audience-Centered Scientific Slide Generation and Evaluation](https://arxiv.org/abs/2609.30294) (Sept., 2026)  
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.30294)
 
@@ -170,13 +212,28 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.00226)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://convdeck.github.io/)
 
++ [ReDeck: Step-Level Render-Grounded Refinement for Document-to-Slide Generation](https://arxiv.org/abs/2609.00194) (Sept., 2026)  
+  [![Star](https://img.shields.io/github/stars/microsoft/ReDeck.svg?style=social&label=Star)](https://github.com/microsoft/ReDeck)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.00194)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://microsoft.github.io/ReDeck/)
+
 + [SeaSlides: Semantic Abstraction Layer for Agentic Slide Generation](https://arxiv.org/abs/2608.03298) (Aug., 2026)  
   [![Star](https://img.shields.io/github/stars/touying-typ/seaslides.svg?style=social&label=Star)](https://github.com/touying-typ/seaslides)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2608.03298)
 
++ [Personalization as Inverse Planning: Learning Latent Design Intents for Agentic Slide Generation via Structural Denoising (SPIRE)](https://arxiv.org/abs/2607.00407) (July., 2026 | ECCV 2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2607.00407)
+
 + [MemSlides: A Hierarchical Memory Driven Agent Framework for Personalized Slide Generation with Multi-turn Local Revision](https://arxiv.org/abs/2606.17162) (June., 2026)  
   [![Star](https://img.shields.io/github/stars/huohua325/Memslides.svg?style=social&label=Star)](https://github.com/huohua325/Memslides)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2606.17162)
+
++ [Design First, Code Later: Aesthetically Pleasing Template-Free Slides Generation (DeepSlides)](https://arxiv.org/abs/2605.26451) (May., 2026)  
+  [![Star](https://img.shields.io/github/stars/sxswz213/DeepSlides.svg?style=social&label=Star)](https://github.com/sxswz213/DeepSlides)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.26451)
+
++ [DeepSlide: From Artifacts to Presentation Delivery](https://arxiv.org/abs/2605.15202) (May., 2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.15202)
 
 + [AeSlides: Incentivizing Aesthetic Layout in LLM-Based Slide Generation via Verifiable Rewards](https://arxiv.org/abs/2604.22840) (Apr., 2026)  
   [![Star](https://img.shields.io/github/stars/ympan0508/aeslides.svg?style=social&label=Star)](https://github.com/ympan0508/aeslides)
@@ -187,9 +244,20 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2604.11969)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://arcdeck.org)
 
-+ [DeepPresenter: Environment-Grounded Reflection for Agentic Presentation Generation](https://arxiv.org/abs/2602.22839) (Feb., 2026)  
++ [PresentBench: A Fine-Grained Rubric-Based Benchmark for Slide Generation](https://arxiv.org/abs/2603.07244) (Mar., 2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2603.07244)
+
++ [DeepPresenter: Environment-Grounded Reflection for Agentic Presentation Generation](https://arxiv.org/abs/2602.22839) (Feb., 2026 | ACL 2026 Findings)  
   [![Star](https://img.shields.io/github/stars/icip-cas/PPTAgent.svg?style=social&label=Star)](https://github.com/icip-cas/PPTAgent)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2602.22839)
+
++ [DECKBench: Benchmarking Multi-Agent Frameworks for Academic Slide Generation and Editing](https://arxiv.org/abs/2602.13318) (Feb., 2026)  
+  [![Star](https://img.shields.io/github/stars/morgan-heisler/DeckBench.svg?style=social&label=Star)](https://github.com/morgan-heisler/DeckBench)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2602.13318)
+
++ [SlidesGen-Bench: Evaluating Slides Generation via Computational and Quantitative Metrics](https://arxiv.org/abs/2601.09487) (Jan., 2026 | EMNLP 2026)  
+  [![Star](https://img.shields.io/github/stars/YunqiaoYang/SlidesGen-Bench.svg?style=social&label=Star)](https://github.com/YunqiaoYang/SlidesGen-Bench)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2601.09487)
 
 + [SlideTailor: Personalized Presentation Slide Generation for Scientific Papers](https://arxiv.org/abs/2512.20292) (Dec., 2025 | AAAI 2026)  
   [![Star](https://img.shields.io/github/stars/nusnlp/SlideTailor.svg?style=social&label=Star)](https://github.com/nusnlp/SlideTailor)
@@ -222,10 +290,25 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2501.00912)
 
 ### Paper-to-Video
++ [mPresenter: An Agentic Framework for Generating Multilingual Presentation Videos from Scientific Papers](https://aclanthology.org/2026.findings-acl.805/) (July., 2026 | ACL 2026 Findings)  
+  [![Star](https://img.shields.io/github/stars/aialt/mpresenter.svg?style=social&label=Star)](https://github.com/aialt/mpresenter)
+  [![Paper](https://img.shields.io/badge/Paper-b31b1b.svg)](https://aclanthology.org/2026.findings-acl.805/)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://mpresenter.github.io/)
+
++ [A Good Talk Does not Look Like a Summary, It Teaches You! Measuring Takeaways from Paper-to-Video Talks](https://arxiv.org/abs/2606.28531) (June., 2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2606.28531)
+
++ [Helping Figures Tell their Story! Paper-Grounded Video Generation Explaining Complex Scientific Figures (MINARD)](https://arxiv.org/abs/2606.12576) (June., 2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2606.12576)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://minard.vercel.app/)
+
 + [PresentAgent-2: Towards Generalist Multimodal Presentation Agents](https://arxiv.org/abs/2605.11363) (May., 2026)  
   [![Star](https://img.shields.io/github/stars/AIGeeksGroup/PresentAgent-2.svg?style=social&label=Star)](https://github.com/AIGeeksGroup/PresentAgent-2)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.11363)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://aigeeksgroup.github.io/PresentAgent-2/)
+
++ [PaperTok: Exploring the Use of Generative AI for Creating Short-form Videos for Research Communication](https://arxiv.org/abs/2601.18218) (Jan., 2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2601.18218)
 
 + [Paper2Video: Automatic Video Generation from Scientific Papers](https://arxiv.org/abs/2510.05096) (Oct., 2025)  
   [![Star](https://img.shields.io/github/stars/showlab/Paper2Video.svg?style=social&label=Star)](https://github.com/showlab/Paper2Video)
@@ -241,9 +324,10 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2507.04036)
 
 ### Paper-to-Webpage
-+ [Human-Agent Collaborative Paper-to-Page Crafting (AutoPage)](https://arxiv.org/abs/2510.19600) (Oct., 2025)  
++ [Human-Agent Collaborative Paper-to-Page Crafting (AutoPage)](https://arxiv.org/abs/2510.19600) (Oct., 2025 | ACL 2026 Findings)  
   [![Star](https://img.shields.io/github/stars/AutoLab-SAI-SJTU/AutoPage.svg?style=social&label=Star)](https://github.com/AutoLab-SAI-SJTU/AutoPage)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2510.19600)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://mqleet.github.io/AutoPage_ProjectPage/)
 
 + [Paper2Web: Let's Make Your Paper Alive!](https://arxiv.org/abs/2510.15842) (Oct., 2025 | ACL 2026 Demo)  
   [![Star](https://img.shields.io/github/stars/YuhangChen1/Paper2All.svg?style=social&label=Star)](https://github.com/YuhangChen1/Paper2All)
