@@ -12,7 +12,7 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
 - [Tools and Building Blocks](#tools-and-building-blocks)
 
 ### Paper-to-Poster Methods
-+ [VASP: Visual-Anchored Agent for Scientific Poster Generation](https://arxiv.org/abs/2611.36048) (Nov., 2026)  
++ [VASP: Visual-Anchored Agent for Scientific Poster Generation](https://arxiv.org/abs/2611.36048) (Nov., 2026 | ICLR 2027)  
   [![Star](https://img.shields.io/github/stars/WTHH031230/VASP.svg?style=social&label=Star)](https://github.com/WTHH031230/VASP)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.36048)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://wthh031230.github.io/VASP/)
@@ -95,7 +95,7 @@ A curated list of methods, benchmarks, agent skills and tools for paper-to-poste
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/1604.01219)
 
 ### Benchmarks and Datasets
-+ [VASP: Visual-Anchored Agent for Scientific Poster Generation (VASP-data)](https://arxiv.org/abs/2611.36048) (Nov., 2026)  
++ [VASP: Visual-Anchored Agent for Scientific Poster Generation (VASP-data)](https://arxiv.org/abs/2611.36048) (Nov., 2026 | ICLR 2027)  
   [![Star](https://img.shields.io/github/stars/WTHH031230/VASP.svg?style=social&label=Star)](https://github.com/WTHH031230/VASP)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.36048)
   [![Website](https://img.shields.io/badge/Dataset-9cf)](https://huggingface.co/datasets/WTHH031230/VASP-data)
