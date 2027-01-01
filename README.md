@@ -98,6 +98,27 @@ Create a `.env` file in the project root and add your OpenAI API key:
 OPENAI_API_KEY=<your_openai_api_key>
 ```
 
+**Optional: a Chat Completions endpoint for the local CLI**
+
+To use a separate provider for both agents, set these values in your local
+`.env` and select `--model_name_t compatible-text --model_name_v compatible-vision`
+in the generation command below. Replace the example values with your provider's
+API root, credentials and model IDs.
+
+```dotenv
+OPENAI_COMPATIBLE_BASE_URL=https://gateway.example/v1
+OPENAI_COMPATIBLE_API_KEY=<provider-key>
+OPENAI_COMPATIBLE_TEXT_MODEL=vendor/text-model
+OPENAI_COMPATIBLE_VISION_MODEL=vendor/vision-model
+```
+
+The SDK appends `/chat/completions`. Choose a provider you trust with the
+paper and figures, and a vision model that accepts image inputs. For a mixed
+setup, change only the desired agent's flag and configure the other agent as
+usual. Each alias requires its own model ID and the shared compatible URL
+and key. The default `4o` agents still use the regular OpenAI settings.
+These options apply to the local CLI only.
+
 **Optional: Google Search API (for logo search)**
 
 To use Google Custom Search for more reliable logo search, add these to your `.env` file:
