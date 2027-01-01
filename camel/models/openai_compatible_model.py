@@ -14,8 +14,9 @@
 
 import os
 from typing import Any, Dict, List, Optional, Union
+from urllib.parse import urlsplit
 
-from openai import OpenAI, Stream
+from openai import DefaultHttpxClient, OpenAI, Stream
 
 from camel.messages import OpenAIMessage
 from camel.models import BaseModelBackend
@@ -28,6 +29,13 @@ from camel.utils import (
     BaseTokenCounter,
     OpenAITokenCounter,
 )
+
+
+def _required_setting(name: str) -> str:
+    value = os.getenv(name, "").strip()
+    if not value:
+        raise ValueError(f"Set {name} for the selected compatible model")
+    return value
 
 
 class OpenAICompatibleModel(BaseModelBackend):
@@ -47,6 +55,28 @@ class OpenAICompatibleModel(BaseModelBackend):
             (default: :obj:`None`)
     """
 
+    @staticmethod
+    def compatible_settings(model_type: str):
+        # PosterAgent uses CLI aliases in filenames. Only send the actual
+        # model ID (which may include slashes) to the backend.
+        role = {"compatible-text": "TEXT", "compatible-vision": "VISION"}.get(
+            model_type
+        )
+        if not role:
+            return None
+        model = _required_setting(f"OPENAI_COMPATIBLE_{role}_MODEL")
+        url = _required_setting("OPENAI_COMPATIBLE_BASE_URL")
+        parts = urlsplit(url)
+        if (
+            parts.scheme not in ("http", "https")
+            or not parts.hostname
+            or parts.username is not None
+            or parts.query
+            or parts.fragment
+        ):
+            raise ValueError("Expected an API root in OPENAI_COMPATIBLE_BASE_URL")
+        return model, url, _required_setting("OPENAI_COMPATIBLE_API_KEY")
+
     def __init__(
         self,
         model_type: Union[ModelType, str],
@@ -56,6 +86,12 @@ class OpenAICompatibleModel(BaseModelBackend):
         token_counter: Optional[BaseTokenCounter] = None,
         timeout=180
     ) -> None:
+        settings = None
+        if api_key is None and url is None:
+            settings = self.compatible_settings(model_type)
+            if settings:
+                model_type, url, api_key = settings
+
         self.api_key = api_key or os.environ.get("OPENAI_COMPATIBILIY_API_KEY")
         self.url = url or os.environ.get("OPENAI_COMPATIBILIY_API_BASE_URL")
         super().__init__(
@@ -63,10 +99,16 @@ class OpenAICompatibleModel(BaseModelBackend):
         )
         self._client = OpenAI(
             timeout=180,
-            max_retries=3,
+            max_retries=0 if settings else 3,
+            http_client=DefaultHttpxClient(follow_redirects=False) if settings else None,
             api_key=self._api_key,
             base_url=self._url,
         )
+
+        if settings:
+            # The SDK otherwise inherits unrelated OpenAI account headers.
+            self._client.organization = None
+            self._client.project = None
 
     def run(
         self,

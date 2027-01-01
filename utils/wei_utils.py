@@ -8,6 +8,7 @@ from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 from camel.types import ModelPlatformType, ModelType
+from camel.models import OpenAICompatibleModel
 from camel.configs import ChatGPTConfig, QwenConfig, VLLMConfig, OpenRouterConfig, GeminiConfig
 import math
 from urllib.parse import quote_from_bytes, quote
@@ -187,6 +188,9 @@ def get_agent_config(model_type):
             'model_config': OpenRouterConfig().as_dict(),
         }
     else:
+        # Validate both agents before the first paid call. Keep credentials
+        # out of the shared config and resolve them in the backend.
+        OpenAICompatibleModel.compatible_settings(model_type)
         agent_config = {
             'model_type': model_type,
             'model_platform': ModelPlatformType.OPENAI_COMPATIBLE_MODEL,
